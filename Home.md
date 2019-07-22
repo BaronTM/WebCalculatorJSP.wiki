@@ -22,7 +22,7 @@ Aplikację należy uruchomić przy wykorzystaniu lokalnego serwera GlassFish.
 
 ***
 
-## Widok
+## Podgląd
 
 ![WebCalculatorJSP](https://i.ibb.co/M8NXpLv/jsp-calc.png)
 
