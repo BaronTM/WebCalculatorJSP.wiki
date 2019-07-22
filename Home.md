@@ -18,7 +18,8 @@ WebCalculatorJSP jest aplikacją kalkulatora wykonaną w technologii JSP. Aplika
 ***
 
 ## Uruchomienie
-Aplikację należy uruchomić przy wykorzystaniu lokalnego serwera GlassFish.
+Aplikację należy uruchomić przy wykorzystaniu lokalnego serwera GlassFish. Następnie w przeglądarce należy wpisać adres 
+http://localhost:8080/Calculator/index.jsp
 
 ***
 
